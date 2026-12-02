@@ -30,6 +30,10 @@ MainWindow::MainWindow(QWidget *parent)
         ui->spinBox_2->setValue(numbers.getMed());
         ui->spinBox_3->setValue(numbers.getMax());
     });
+
+    ui->spinBox->setValue(numbers.getMin());
+    ui->spinBox_2->setValue(numbers.getMed());
+    ui->spinBox_3->setValue(numbers.getMax());
 }
 
 MainWindow::~MainWindow()
